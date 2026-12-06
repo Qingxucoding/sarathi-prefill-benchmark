@@ -1,0 +1,3 @@
+chunk,requests,recorded_batches,kernels,kernel_span_ms,kernel_sum_ms,kernel_union_ms,memory_union_ms,memory_only_ms,uncovered_by_recorded_gpu_ms,kernel_coverage_pct,mean_kernel_us,annotations,window
+1024,8,24,9128,667.5426630859375,506.107232,506.10731640625,4.27091796875,4.27091796875,157.1644287109375,75.81647501997864,55.44557756354076,0,first kernel start to last kernel end; prefill plus decode; concurrency=1
+128,8,136,53176,1888.4305380859375,1077.31801,1077.318892578125,10.53698046875,10.53698046875,800.5746650390626,57.048372754555565,20.25947814803671,0,first kernel start to last kernel end; prefill plus decode; concurrency=1
